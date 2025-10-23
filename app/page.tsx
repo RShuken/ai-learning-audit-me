@@ -65,9 +65,9 @@ export default function Home() {
   };
 
   return (
-    <main className="h-screen w-screen overflow-hidden">
+    <main className="min-h-screen w-screen">
       {stage === 'start' && (
-        <div className="h-full bg-gradient-to-br from-purple-50 via-white to-blue-50 flex flex-col items-center justify-center px-6">
+        <div className="min-h-screen bg-gradient-to-br from-purple-50 via-white to-blue-50 flex flex-col items-center justify-start px-6 py-12 overflow-y-auto">
           <div className="mb-8 text-center">
             <div className="w-24 h-24 mx-auto mb-6 rounded-full bg-gradient-to-br from-cyan-400 via-blue-500 to-purple-600 flex items-center justify-center shadow-2xl">
               <span className="text-4xl font-bold text-white">S</span>
@@ -118,13 +118,13 @@ export default function Home() {
       )}
 
       {stage === 'chat' && (
-        <div className="h-full bg-gradient-to-br from-purple-50 via-white to-blue-50">
+        <div className="h-screen bg-gradient-to-br from-purple-50 via-white to-blue-50 overflow-hidden">
           <ChatInterface onComplete={handleChatComplete} demoId={demoId} />
         </div>
       )}
 
       {stage === 'generating' && (
-        <div className="h-full bg-gradient-to-br from-purple-50 via-white to-blue-50 flex flex-col items-center justify-center">
+        <div className="h-screen bg-gradient-to-br from-purple-50 via-white to-blue-50 flex flex-col items-center justify-center overflow-hidden">
           <div className="text-center">
             <div className="mb-8">
               <div className="w-24 h-24 mx-auto mb-6 rounded-full bg-gradient-to-br from-cyan-400 via-blue-500 to-purple-600 flex items-center justify-center shadow-2xl animate-pulse-slow">
